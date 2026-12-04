@@ -7,6 +7,14 @@ description: Use when designing, implementing, refactoring, or reviewing code to
 
 For each representation or runtime decision under consideration, ask when its information becomes known. Prefer a static representation for facts fixed at implementation or build time, subject to the readability and runtime boundaries below.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | コードで扱う値や選択の表現を決める |
+| 実装 | 値や選択をコードで表現する |
+| レビュー | コードの変更をレビューする |
+
 ## Core principles
 
 - Express facts known at implementation time directly in code or data.
